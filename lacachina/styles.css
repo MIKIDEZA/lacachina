@@ -1,0 +1,49 @@
+.publicacion {
+    border:1px solid #ccc;
+    padding:6px 8px;          /* menos padding, más compacto */
+    margin-bottom:5px;
+    border-radius:5px;
+    background:#fff;
+    font-size:0.9rem;         /* texto más pequeño */
+    max-height:60px;          /* altura fija para que quepan más publicaciones */
+    overflow:hidden;          /* si texto largo, no expande */
+}
+
+.pizarra {
+    display:flex;
+    gap:20px;
+    max-height:80vh;          /* límite visual de altura de pizarra */
+    overflow-y:auto;          /* scroll solo vertical si hay muchas publicaciones */
+}
+
+.producto-caliente {
+    border:2px solid #ff5722;
+    padding:6px 8px;
+    margin-bottom:5px;
+    border-radius:5px;
+    background:#fff3e0;
+    font-size:0.9rem;
+    max-height:60px;
+    overflow:hidden;
+}
+
+.podio div {
+    padding:4px 6px;
+    border-bottom:1px dashed #ccc;
+}
+
+button.reaccionar {
+    cursor:pointer;
+    background:#ff5722;
+    color:#fff;
+    border:none;
+    border-radius:4px;
+    padding:3px 6px;
+    font-size:0.8rem;
+    margin-top:3px;
+    transition: transform 0.2s;
+}
+
+button.reaccionar:hover {
+    transform: scale(1.1);
+}
